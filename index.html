@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexible Pricing Plans</title>
+    <!-- Google Fonts Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="pricing-header">
+        <h1>Our Pricing Plans</h1>
+        <p>Simple, transparent pricing for teams of all sizes.</p>
+        
+        <!-- Toggle Switch Bill -->
+        <div class="toggle-container">
+            <span class="toggle-label active" id="monthly-label">Monthly</span>
+            <label class="switch">
+                <input type="checkbox" id="billing-toggle">
+                <span class="slider round"></span>
+            </label>
+            <span class="toggle-label" id="yearly-label">Yearly <span class="discount">Save 20%</span></span>
+        </div>
+    </header>
+
+    <main class="pricing-grid">
+        <!-- Card 1: Basic -->
+        <div class="pricing-card">
+            <div class="card-header">
+                <h3>Basic</h3>
+                <p>Perfect for freelancers and individuals getting started.</p>
+                <div class="price-container">
+                    <span class="currency">$</span>
+                    <span class="price" data-monthly="19" data-yearly="15">19</span>
+                    <span class="period">/mo</span>
+                </div>
+            </div>
+            <ul class="features-list">
+                <li><span>✓</span> 5 Project Workspace</li>
+                <li><span>✓</span> Basic Analytics</li>
+                <li><span>✓</span> 10GB Cloud Storage</li>
+                <li class="disabled"><span>✕</span> Priority Support</li>
+                <li class="disabled"><span>✕</span> Custom Domain</li>
+            </ul>
+            <button class="card-btn">Get Started</button>
+        </div>
+
+        <!-- Card 2: Pro (Featured/Popular) -->
+        <div class="pricing-card featured">
+            <div class="badge">Most Popular</div>
+            <div class="card-header">
+                <h3>Pro</h3>
+                <p>Ideal for growing teams and small businesses.</p>
+                <div class="price-container">
+                    <span class="currency">$</span>
+                    <span class="price" data-monthly="49" data-yearly="39">49</span>
+                    <span class="period">/mo</span>
+                </div>
+            </div>
+            <ul class="features-list">
+                <li><span>✓</span> Unlimited Workspaces</li>
+                <li><span>✓</span> Advanced Analytics</li>
+                <li><span>✓</span> 100GB Cloud Storage</li>
+                <li><span>✓</span> Priority Support</li>
+                <li class="disabled"><span>✕</span> Custom Domain</li>
+            </ul>
+            <button class="card-btn">Go Pro</button>
+        </div>
+
+        <!-- Card 3: Enterprise -->
+        <div class="pricing-card">
+            <div class="card-header">
+                <h3>Enterprise</h3>
+                <p>Advanced tools and control for large scale operations.</p>
+                <div class="price-container">
+                    <span class="currency">$</span>
+                    <span class="price" data-monthly="99" data-yearly="79">99</span>
+                    <span class="period">/mo</span>
+                </div>
+            </div>
+            <ul class="features-list">
+                <li><span>✓</span> Unlimited Everything</li>
+                <li><span>✓</span> Custom Integrations</li>
+                <li><span>✓</span> 1TB Cloud Storage</li>
+                <li><span>✓</span> 24/7 Dedicated Support</li>
+                <li><span>✓</span> Custom Domain</li>
+            </ul>
+            <button class="card-btn">Contact Sales</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
